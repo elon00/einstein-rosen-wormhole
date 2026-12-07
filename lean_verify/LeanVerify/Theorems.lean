@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms einstein_rosen_wormhole_reentrancy_blocked
+#print axioms einstein_rosen_wormhole_underpaid_rejected
+#print axioms einstein_rosen_wormhole_zero_owner_rejected
+#print axioms einstein_rosen_wormhole_mint_preserves_cap
+#print axioms einstein_rosen_wormhole_mint_conserves_supply_diff
+end LeanVerify
